@@ -914,9 +914,6 @@ questions = [
             "sog":  0, "poe": -4, "dai":  0, "civ":  6,
         }
     },
-
-    
-    
     
     {
         "question": "A nation that surrenders control of its natural landscape and resources to global markets has already begun selling off its own identity.",
