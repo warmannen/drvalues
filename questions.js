@@ -832,7 +832,7 @@ questions = [
     
     
     {
-        "question": "Revolutions are only morally correct when they restore enduring, ancient heritage or institutions rather than create something entirely new.",
+        "question": "Overthrowing a government is only morally correct when that overthrow restores enduring, ancient heritage or institutions rather than create something entirely new.",
         "effect": {
             "sol": -8, "ohc": -6, "epg":  0, "atd":  0,
             "sog":  0, "poe":  0, "dai":  6, "civ":  4,
