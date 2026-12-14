@@ -926,4 +926,12 @@ questions = [
         }
     },
 
+    {
+        "question": "There is more to my national identity than allegiance to a polity.",
+        "effect": {
+            "sol":  6, "ohc": -6, "epg":  0, "atd":  0,
+            "sog":  0, "poe": -4, "dai":  -3, "civ":  6,
+        }
+    }
+
 ];
