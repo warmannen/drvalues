@@ -933,5 +933,4 @@ questions = [
             "sog":  0, "poe": -4, "dai":  -3, "civ":  6,
         }
     }
-
 ];
